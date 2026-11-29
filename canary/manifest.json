@@ -421,14 +421,17 @@
     {
       "name": "nvidia",
       "url": "https://updates.sinty.dev/artifacts/v379/firmware-active-nvidia.img",
-      "hash": "b221332cd7a231584883767a7f74303dc8aade5d23cdc42862b1b592b05a644c",
-      "verity_hash": "a694090ce1d102252182702d2acbf7027805e8d9bffd47d17eac1bd4fce65271",
+      "hash": "7c3c4dc3c6ed86f1a89b0c2e4cb3d5e4d77107c96ca060b95e290d56476ed188",
+      "verity_hash": "957137c9cca07e003e2f31661cd2ee7347cb0bc12960fa483001ca9c8b750fdb",
       "hashtree_url": "https://updates.sinty.dev/artifacts/v379/firmware-active-nvidia.hash",
-      "hashtree_hash": "a37a8e942a214be7fad438fed104961c7c5816c3d066bfe010aecd2cff9d4bd9",
-      "version": 2,
+      "hashtree_hash": "0225eb1f8fa65b5a0dd7c4d2cdd9e7a36c5aa521be637ea35efddc3ff445da21",
+      "version": 3,
       "chips": [
         "nvidia"
-      ]
+      ],
+      "kernel_min": "7.3.5",
+      "kernel_max": "7.3.5",
+      "opt_in": true
     }
   ]
 }
