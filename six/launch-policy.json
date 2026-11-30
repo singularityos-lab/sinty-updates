@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "release_version": "v418",
- "kernelcache_sha256": "47142833547ac685ae464127e454d83fd76ffaa9317449d00d33aa22067f83b0",
+ "release_version": "v420",
+ "kernelcache_sha256": "a198aae87a20886c37a9ad5dab55e1c9ff25a1294ec18baf7518e409fe91874a",
  "pcr9_event_sha256": "43ab03f31b235f22beb9e253e3f2b9d142ed056f0d5b0a27a1b914df343f50e8",
- "pcr10_event_sha256": "9768a806409001f48c8f21d01bf174a6c7fafb03785cf71724b74317ded76cba",
+ "pcr10_event_sha256": "792fb6ecde47364cc6a7e814656c8b62f4dcfdf90191ada9868d149fc9016855",
  "pcr11_event_sha256": "0085e065329016582e75fff50c1451458f3593725d4e5fff9dc7a8ab25ca8614"
 }
