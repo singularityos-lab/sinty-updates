@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "release_version": "v420",
- "kernelcache_sha256": "a198aae87a20886c37a9ad5dab55e1c9ff25a1294ec18baf7518e409fe91874a",
- "pcr9_event_sha256": "43ab03f31b235f22beb9e253e3f2b9d142ed056f0d5b0a27a1b914df343f50e8",
- "pcr10_event_sha256": "792fb6ecde47364cc6a7e814656c8b62f4dcfdf90191ada9868d149fc9016855",
- "pcr11_event_sha256": "0085e065329016582e75fff50c1451458f3593725d4e5fff9dc7a8ab25ca8614"
+ "release_version": "v421",
+ "kernelcache_sha256": "76ac2108cedc52d429f026e7c2b2e68cc06dd9e5eb5c6dcb8dbe1bb2d05e7e4b",
+ "pcr9_event_sha256": "78e1b008834ad86fb63343c281d6040180cf6ae2efe3c1e2aaef5435adbf89f2",
+ "pcr10_event_sha256": "60e3375fae193882a964937bde1b6454f34240c4392fba993c4474b15581cd84",
+ "pcr11_event_sha256": "af2b836d2624dacf73560905427e05ff293b11a7c4d9d1dcb00dd2ae0b0263c6"
 }
