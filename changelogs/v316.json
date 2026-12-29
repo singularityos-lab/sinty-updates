@@ -1,0 +1,13 @@
+{
+  "version": "v316",
+  "product": "26",
+  "build": "26A148",
+  "date": "2026-11-12",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Updates",
+      "text": "A failed preparation of the boot loader is tried again."
+    }
+  ]
+}

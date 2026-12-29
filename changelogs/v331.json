@@ -1,0 +1,13 @@
+{
+  "version": "v331",
+  "product": "26",
+  "build": "26A163",
+  "date": "2026-11-20",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Setup",
+      "text": "The pages show their content again."
+    }
+  ]
+}

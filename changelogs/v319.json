@@ -1,0 +1,43 @@
+{
+  "version": "v319",
+  "product": "26",
+  "build": "26A151",
+  "date": "2026-11-15",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Sinty Aegis",
+      "text": "Alerts for dangers and severe weather, with a sound for the serious ones, a page in Settings and an emergency call screen."
+    },
+    {
+      "kind": "added",
+      "area": "Atelier",
+      "text": "Clothes from skirt and trouser blocks, sewn in a pattern window and draped on a body with your measurements."
+    },
+    {
+      "kind": "added",
+      "area": "Icons",
+      "text": "Laptop, tablet, television, board and media services."
+    },
+    {
+      "kind": "improved",
+      "area": "Sinty AI",
+      "text": "Its orb is animated in the palette, the top bar and Settings."
+    },
+    {
+      "kind": "fixed",
+      "area": "Colors",
+      "text": "One click applies the chosen color."
+    },
+    {
+      "kind": "fixed",
+      "area": "Database",
+      "text": "Opening a file does not change it."
+    },
+    {
+      "kind": "fixed",
+      "area": "Lettere",
+      "text": "Dates with a leading zero are read correctly."
+    }
+  ]
+}

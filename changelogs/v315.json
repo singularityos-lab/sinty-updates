@@ -1,0 +1,28 @@
+{
+  "version": "v315",
+  "product": "26",
+  "build": "26A147",
+  "date": "2026-11-12",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Updates",
+      "text": "Releases reach the canary channel first and stable later. The channel is chosen in Settings and shown at start."
+    },
+    {
+      "kind": "added",
+      "area": "Sinty AI",
+      "text": "It reads and changes every setting, and each change can be undone."
+    },
+    {
+      "kind": "added",
+      "area": "Games",
+      "text": "Game Mode works without the extra service."
+    },
+    {
+      "kind": "fixed",
+      "area": "Sinty AI",
+      "text": "It refuses to run as administrator."
+    }
+  ]
+}

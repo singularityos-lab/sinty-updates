@@ -1,0 +1,28 @@
+{
+  "version": "v334",
+  "product": "26",
+  "build": "26A166",
+  "date": "2026-11-20",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Phone",
+      "text": "The power button turns the screen off, and the keys of the screen keyboard and lock screen vibrate."
+    },
+    {
+      "kind": "added",
+      "area": "Pixel 7 Pro",
+      "text": "Support for the modem."
+    },
+    {
+      "kind": "added",
+      "area": "Developer",
+      "text": "The debug bridge can be allowed to connect without asking each time."
+    },
+    {
+      "kind": "fixed",
+      "area": "Browser",
+      "text": "Web pages play sound."
+    }
+  ]
+}

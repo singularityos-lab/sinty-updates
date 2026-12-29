@@ -1,0 +1,18 @@
+{
+  "version": "v323",
+  "product": "26",
+  "build": "26A155",
+  "date": "2026-11-16",
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "Games",
+      "text": "With Game Mode on, hidden apps get less of the processor."
+    },
+    {
+      "kind": "fixed",
+      "area": "Wi-Fi",
+      "text": "Firmware for Intel 7265, 3160 and 3168 and for Qualcomm ath10k is included."
+    }
+  ]
+}

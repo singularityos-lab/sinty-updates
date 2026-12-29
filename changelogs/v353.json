@@ -1,0 +1,28 @@
+{
+  "version": "v353",
+  "product": "26",
+  "build": "26A185",
+  "date": "2026-11-24",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Apps",
+      "text": "Calculator, Formula and Photos move to another device with what is open in them."
+    },
+    {
+      "kind": "improved",
+      "area": "Apps",
+      "text": "Apps start with less memory and reload the theme only when it changes."
+    },
+    {
+      "kind": "improved",
+      "area": "Updates",
+      "text": "An interrupted download goes on from where it stopped."
+    },
+    {
+      "kind": "fixed",
+      "area": "Keyboard",
+      "text": "The light key works, and the level changed by the keyboard itself is shown."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "version": "v337",
+  "product": "26",
+  "build": "26A169",
+  "date": "2026-11-21",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Phone",
+      "text": "Widgets and icons on the home screen are arranged by touch."
+    },
+    {
+      "kind": "added",
+      "area": "Phone",
+      "text": "Characters, Music, Photos, Reader and Tasks open their details as a full page."
+    },
+    {
+      "kind": "added",
+      "area": "Screen keyboard",
+      "text": "It follows the language of the system."
+    },
+    {
+      "kind": "added",
+      "area": "Store",
+      "text": "Facebook, X, Instagram and TikTok as web apps."
+    },
+    {
+      "kind": "improved",
+      "area": "Phone",
+      "text": "Quick settings tiles have labels."
+    },
+    {
+      "kind": "fixed",
+      "area": "Store",
+      "text": "Scrolling on a card no longer opens it."
+    },
+    {
+      "kind": "fixed",
+      "area": "Desktop",
+      "text": "One crash of the desktop no longer switches it to software graphics."
+    },
+    {
+      "kind": "fixed",
+      "area": "Recording",
+      "text": "The level meters work."
+    }
+  ]
+}

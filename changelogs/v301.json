@@ -1,0 +1,68 @@
+{
+  "version": "v301",
+  "product": "26",
+  "build": "26A133",
+  "date": "2026-11-07",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Sinty AI",
+      "text": "Apps such as Browser, Lettere, Calendar, Notes, Write, Photos and Draw can be used by the assistant."
+    },
+    {
+      "kind": "added",
+      "area": "Browser",
+      "text": "Extensions from the Chrome Web Store, and a kiosk mode."
+    },
+    {
+      "kind": "added",
+      "area": "Messages",
+      "text": "Pictures in the conversation, attachments prepared before sending, pinned chats, and Teams and Talk photos."
+    },
+    {
+      "kind": "added",
+      "area": "Logs",
+      "text": "System crashes, the kernel log and the sealed startup log."
+    },
+    {
+      "kind": "added",
+      "area": "Reader",
+      "text": "Page colors: dimmed, dark, sepia and night."
+    },
+    {
+      "kind": "added",
+      "area": "Apps",
+      "text": "Apps in the background can be paused. Their windows turn gray with a button to resume."
+    },
+    {
+      "kind": "added",
+      "area": "Disks",
+      "text": "Remaining life of NVMe drives."
+    },
+    {
+      "kind": "improved",
+      "area": "Security",
+      "text": "Simulated typing cannot reach the lock screen and password dialogs."
+    },
+    {
+      "kind": "improved",
+      "area": "Apps",
+      "text": "Large files, folders and pictures load without blocking the window."
+    },
+    {
+      "kind": "fixed",
+      "area": "Keyring",
+      "text": "It opens with the login on encrypted homes."
+    },
+    {
+      "kind": "fixed",
+      "area": "Lettere",
+      "text": "Large mailboxes no longer block the window."
+    },
+    {
+      "kind": "fixed",
+      "area": "Startup",
+      "text": "The logo fits the screen."
+    }
+  ]
+}

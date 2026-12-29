@@ -1,0 +1,23 @@
+{
+  "version": "v343",
+  "product": "26",
+  "build": "26A175",
+  "date": "2026-11-22",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Settings",
+      "text": "Pages have a header with animated icons."
+    },
+    {
+      "kind": "added",
+      "area": "Phone",
+      "text": "Dialer, recent calls and call screen are redesigned. The microphone can be muted during a call."
+    },
+    {
+      "kind": "improved",
+      "area": "Lock and login screens",
+      "text": "The caret blinks and the password shows how many characters you typed."
+    }
+  ]
+}

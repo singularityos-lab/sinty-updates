@@ -1,0 +1,13 @@
+{
+  "version": "v303",
+  "product": "26",
+  "build": "26A135",
+  "date": "2026-11-08",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Apps",
+      "text": "Document Scanner, Reader and Publish no longer replace a system library with their own copy."
+    }
+  ]
+}

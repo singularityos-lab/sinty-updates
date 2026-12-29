@@ -1,0 +1,38 @@
+{
+  "version": "v349",
+  "product": "26",
+  "build": "26A181",
+  "date": "2026-11-23",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Hub",
+      "text": "Phones and tablets have a page beside the home screen with mail, messages and calls from every app."
+    },
+    {
+      "kind": "added",
+      "area": "Nearby",
+      "text": "The desktop of a Sinty Core can be shown on, or shared with, a paired device."
+    },
+    {
+      "kind": "added",
+      "area": "Games",
+      "text": "GameMode and MangoHud are included, and a hint recalls the overlay shortcut when a game goes full screen."
+    },
+    {
+      "kind": "improved",
+      "area": "Overview",
+      "text": "Windows fade out when it opens."
+    },
+    {
+      "kind": "improved",
+      "area": "Icons",
+      "text": "Dock and launcher icons react to the press."
+    },
+    {
+      "kind": "fixed",
+      "area": "Desktop",
+      "text": "After a compositor crash the desktop comes back on the graphics card, not on the slow software path."
+    }
+  ]
+}

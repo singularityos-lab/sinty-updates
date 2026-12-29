@@ -1,0 +1,23 @@
+{
+  "version": "v330",
+  "product": "26",
+  "build": "26A162",
+  "date": "2026-11-20",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Debug bridge",
+      "text": "It works over the USB cable on devices that allow it."
+    },
+    {
+      "kind": "fixed",
+      "area": "Setup",
+      "text": "It no longer crashes on phones."
+    },
+    {
+      "kind": "fixed",
+      "area": "Startup",
+      "text": "Devices without a console start."
+    }
+  ]
+}

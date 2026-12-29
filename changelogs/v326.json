@@ -1,0 +1,53 @@
+{
+  "version": "v326",
+  "product": "26",
+  "build": "26A158",
+  "date": "2026-11-17",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Store",
+      "text": "Web apps have a category."
+    },
+    {
+      "kind": "added",
+      "area": "TV",
+      "text": "Text fields work with a keyboard made for the remote, and apps declare which screens they are made for."
+    },
+    {
+      "kind": "added",
+      "area": "Tablet",
+      "text": "A home screen, with gestures for home and top bar."
+    },
+    {
+      "kind": "added",
+      "area": "Desktop",
+      "text": "Resting on a dock icon shows its windows."
+    },
+    {
+      "kind": "added",
+      "area": "Browser",
+      "text": "Web apps can be installed from the command line."
+    },
+    {
+      "kind": "improved",
+      "area": "Browser",
+      "text": "Pages follow the refresh of the screen."
+    },
+    {
+      "kind": "fixed",
+      "area": "Browser",
+      "text": "Streaming sites play protected video."
+    },
+    {
+      "kind": "fixed",
+      "area": "Desktop",
+      "text": "Accent colors close to white or black stay readable."
+    },
+    {
+      "kind": "fixed",
+      "area": "Wi-Fi",
+      "text": "Names resolve on the network joined at boot."
+    }
+  ]
+}

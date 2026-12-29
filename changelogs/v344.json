@@ -1,0 +1,43 @@
+{
+  "version": "v344",
+  "product": "26",
+  "build": "26A176",
+  "date": "2026-11-23",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Settings",
+      "text": "Date and time are changed in the page."
+    },
+    {
+      "kind": "improved",
+      "area": "Time picker and calendar",
+      "text": "New look."
+    },
+    {
+      "kind": "improved",
+      "area": "Lock and login screens",
+      "text": "Both use the same panels."
+    },
+    {
+      "kind": "improved",
+      "area": "Touch",
+      "text": "Panels and dragged surfaces stay under the finger."
+    },
+    {
+      "kind": "fixed",
+      "area": "Mobile network",
+      "text": "The eSIM is reported as embedded, and the modem has time to switch to it."
+    },
+    {
+      "kind": "fixed",
+      "area": "Edit",
+      "text": "All the breakpoints of a file are read."
+    },
+    {
+      "kind": "fixed",
+      "area": "Debug bridge",
+      "text": "Changes to the system are refused when the device is locked."
+    }
+  ]
+}

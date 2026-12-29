@@ -1,0 +1,23 @@
+{
+  "version": "v341",
+  "product": "26",
+  "build": "26A173",
+  "date": "2026-11-22",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Icons",
+      "text": "SVG icons with shadows are drawn."
+    },
+    {
+      "kind": "fixed",
+      "area": "Services",
+      "text": "A service that stops before it is ready is started again."
+    },
+    {
+      "kind": "fixed",
+      "area": "Mobile network",
+      "text": "The Pixel modem gives its data the time it needs."
+    }
+  ]
+}

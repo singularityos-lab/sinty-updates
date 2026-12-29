@@ -1,0 +1,53 @@
+{
+  "version": "v313",
+  "product": "26",
+  "build": "26A145",
+  "date": "2026-11-09",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Sinty Core",
+      "text": "One computer gives its desktop to other screens. Pairing and backup of the screens are in Settings."
+    },
+    {
+      "kind": "added",
+      "area": "Sinty Key",
+      "text": "It is announced when you insert it, can be prepared from any USB drive, and removing it locks the session."
+    },
+    {
+      "kind": "added",
+      "area": "Typing",
+      "text": "Bijoy for Bengali."
+    },
+    {
+      "kind": "improved",
+      "area": "Settings",
+      "text": "Pages are in alphabetical order, with the most used first."
+    },
+    {
+      "kind": "improved",
+      "area": "Updates",
+      "text": "Downloads are retried and continue after errors."
+    },
+    {
+      "kind": "fixed",
+      "area": "Administrator password",
+      "text": "The request accepts the right PIN."
+    },
+    {
+      "kind": "fixed",
+      "area": "Login",
+      "text": "A wrong PIN always says so, and the message stays visible."
+    },
+    {
+      "kind": "fixed",
+      "area": "Keyboard",
+      "text": "Power and sleep keys reach the desktop."
+    },
+    {
+      "kind": "fixed",
+      "area": "Disks",
+      "text": "The drive the system runs from cannot be ejected."
+    }
+  ]
+}

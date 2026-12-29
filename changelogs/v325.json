@@ -1,0 +1,13 @@
+{
+  "version": "v325",
+  "product": "26",
+  "build": "26A157",
+  "date": "2026-11-16",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Games",
+      "text": "Wine and Proton can use NTSYNC."
+    }
+  ]
+}

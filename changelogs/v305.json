@@ -1,0 +1,18 @@
+{
+  "version": "v305",
+  "product": "26",
+  "build": "26A137",
+  "date": "2026-11-08",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Desktop",
+      "text": "The settings the desktop reads at start are included."
+    },
+    {
+      "kind": "fixed",
+      "area": "Administrator password",
+      "text": "Apps can ask for it."
+    }
+  ]
+}

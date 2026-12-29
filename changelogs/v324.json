@@ -1,0 +1,13 @@
+{
+  "version": "v324",
+  "product": "26",
+  "build": "26A156",
+  "date": "2026-11-16",
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "Release",
+      "text": "The same system as v323, published again."
+    }
+  ]
+}

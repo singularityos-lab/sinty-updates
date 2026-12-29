@@ -1,0 +1,33 @@
+{
+  "version": "v333",
+  "product": "26",
+  "build": "26A165",
+  "date": "2026-11-20",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Memory",
+      "text": "Part of the memory is compressed when it fills up, so the computer slows down instead of freezing."
+    },
+    {
+      "kind": "added",
+      "area": "Browser",
+      "text": "Text fields in web pages work with input methods."
+    },
+    {
+      "kind": "fixed",
+      "area": "Settings",
+      "text": "Saving a setting no longer blocks."
+    },
+    {
+      "kind": "fixed",
+      "area": "Browser",
+      "text": "Protected video is downloaded for the right processor."
+    },
+    {
+      "kind": "fixed",
+      "area": "Startup",
+      "text": "The desktop waits for the graphics card on ARM boards."
+    }
+  ]
+}

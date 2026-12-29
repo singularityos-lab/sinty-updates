@@ -1,0 +1,13 @@
+{
+  "version": "v306",
+  "product": "26",
+  "build": "26A138",
+  "date": "2026-11-08",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Settings",
+      "text": "A missing setting uses its default instead of closing the program."
+    }
+  ]
+}

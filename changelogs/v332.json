@@ -1,0 +1,18 @@
+{
+  "version": "v332",
+  "product": "26",
+  "build": "26A164",
+  "date": "2026-11-20",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "ARM",
+      "text": "Devices can prepare and install updates."
+    },
+    {
+      "kind": "fixed",
+      "area": "Startup",
+      "text": "The checks made at boot reach the running system."
+    }
+  ]
+}

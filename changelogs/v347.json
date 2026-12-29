@@ -1,0 +1,28 @@
+{
+  "version": "v347",
+  "product": "26",
+  "build": "26A179",
+  "date": "2026-11-23",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Games",
+      "text": "Super+G opens an overlay on full screen games."
+    },
+    {
+      "kind": "added",
+      "area": "Games",
+      "text": "Game Mode follows any game."
+    },
+    {
+      "kind": "added",
+      "area": "Developer",
+      "text": "The recovery page can choose modem standby and data line, and send raw modem requests."
+    },
+    {
+      "kind": "fixed",
+      "area": "Mobile network",
+      "text": "The eSIM works on the line the modem gives it."
+    }
+  ]
+}

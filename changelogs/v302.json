@@ -1,0 +1,23 @@
+{
+  "version": "v302",
+  "product": "26",
+  "build": "26A134",
+  "date": "2026-11-07",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "NVIDIA",
+      "text": "A second NVIDIA card uses the installed driver."
+    },
+    {
+      "kind": "fixed",
+      "area": "Updates",
+      "text": "Firmware already installed no longer stops an update."
+    },
+    {
+      "kind": "fixed",
+      "area": "Browser",
+      "text": "Apps that show web pages use the same engine as the browser."
+    }
+  ]
+}

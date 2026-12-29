@@ -1,0 +1,33 @@
+{
+  "version": "v336",
+  "product": "26",
+  "build": "26A168",
+  "date": "2026-11-21",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "TV",
+      "text": "Web apps use the whole screen."
+    },
+    {
+      "kind": "added",
+      "area": "Mobile network",
+      "text": "The eSIM is used when there is no SIM."
+    },
+    {
+      "kind": "improved",
+      "area": "TV",
+      "text": "The home screen draws 30 frames a second when no app is open."
+    },
+    {
+      "kind": "fixed",
+      "area": "Lock screen",
+      "text": "Power and volume keys work while the screen is locked."
+    },
+    {
+      "kind": "fixed",
+      "area": "Graphics",
+      "text": "NVIDIA drivers for Jetson are offered only on Jetson."
+    }
+  ]
+}

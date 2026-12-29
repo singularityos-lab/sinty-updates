@@ -1,0 +1,18 @@
+{
+  "version": "v345",
+  "product": "26",
+  "build": "26A177",
+  "date": "2026-11-23",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Phone",
+      "text": "Power and volume down take a screenshot."
+    },
+    {
+      "kind": "fixed",
+      "area": "Browser",
+      "text": "Signing in with a passkey no longer crashes."
+    }
+  ]
+}

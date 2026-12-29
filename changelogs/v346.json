@@ -1,0 +1,23 @@
+{
+  "version": "v346",
+  "product": "26",
+  "build": "26A178",
+  "date": "2026-11-23",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Icons",
+      "text": "Animated icons play in dark mode and with the accent color, and folders follow the accent color."
+    },
+    {
+      "kind": "fixed",
+      "area": "Updates",
+      "text": "The first check uses the channel of the installed release."
+    },
+    {
+      "kind": "fixed",
+      "area": "cpak",
+      "text": "Updates and rollbacks stay with the publisher you installed from."
+    }
+  ]
+}

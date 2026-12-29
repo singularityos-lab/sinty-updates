@@ -1,0 +1,23 @@
+{
+  "version": "v340",
+  "product": "26",
+  "build": "26A172",
+  "date": "2026-11-22",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Browser",
+      "text": "Netflix plays."
+    },
+    {
+      "kind": "fixed",
+      "area": "Setup",
+      "text": "The first setup starts on boards with a graphics card."
+    },
+    {
+      "kind": "fixed",
+      "area": "Mobile network",
+      "text": "The eSIM uses the line of an empty SIM slot."
+    }
+  ]
+}

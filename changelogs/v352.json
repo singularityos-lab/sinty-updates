@@ -1,0 +1,48 @@
+{
+  "version": "v352",
+  "product": "26",
+  "build": "26A184",
+  "date": "2026-11-24",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Settings",
+      "text": "Screensaver and Lock has its own category. Animated icons and tap to click have a switch."
+    },
+    {
+      "kind": "added",
+      "area": "cpak",
+      "text": "Flatpak remotes can be added, removed and listed, and tray icons of isolated programs appear on the desktop."
+    },
+    {
+      "kind": "added",
+      "area": "cpak",
+      "text": "Packages can use the fonts of the system when you allow it."
+    },
+    {
+      "kind": "improved",
+      "area": "Desktop",
+      "text": "Content that scrolls fades at its edges."
+    },
+    {
+      "kind": "fixed",
+      "area": "Lock screen",
+      "text": "The screen locks before sleep, and one lock screen starts at a time."
+    },
+    {
+      "kind": "fixed",
+      "area": "Accessibility",
+      "text": "High contrast and large text stay above the themes you install."
+    },
+    {
+      "kind": "fixed",
+      "area": "Write",
+      "text": "Screen readers get the real position of text, caret and selection."
+    },
+    {
+      "kind": "fixed",
+      "area": "Login",
+      "text": "Messages and errors from the sign-in are shown, and a failed attempt is closed before the next."
+    }
+  ]
+}

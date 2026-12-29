@@ -1,0 +1,13 @@
+{
+  "version": "v320",
+  "product": "26",
+  "build": "26A152",
+  "date": "2026-11-15",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Desktop",
+      "text": "A missing setting uses its default instead of closing the desktop."
+    }
+  ]
+}

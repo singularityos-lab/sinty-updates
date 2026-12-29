@@ -1,0 +1,58 @@
+{
+  "version": "v322",
+  "product": "26",
+  "build": "26A154",
+  "date": "2026-11-16",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Phone",
+      "text": "New app for calls."
+    },
+    {
+      "kind": "added",
+      "area": "Messages",
+      "text": "SMS are sent and received through the modem of the computer."
+    },
+    {
+      "kind": "added",
+      "area": "Files",
+      "text": "A Sinty AI card for file results."
+    },
+    {
+      "kind": "improved",
+      "area": "TV",
+      "text": "Home apps are wide tiles that grow when selected."
+    },
+    {
+      "kind": "fixed",
+      "area": "Files",
+      "text": "One click selects in column view, and the columns refresh."
+    },
+    {
+      "kind": "fixed",
+      "area": "Lettere",
+      "text": "Replies are sent from a real account, and toolbar actions work."
+    },
+    {
+      "kind": "fixed",
+      "area": "Notes",
+      "text": "The pen draws with the mouse on text pages, and checkboxes are visible on colored pages."
+    },
+    {
+      "kind": "fixed",
+      "area": "Characters",
+      "text": "Characters that no font can draw are hidden."
+    },
+    {
+      "kind": "fixed",
+      "area": "Calculator",
+      "text": "Long results shrink instead of widening the window."
+    },
+    {
+      "kind": "fixed",
+      "area": "Desktop",
+      "text": "After the graphics driver loads, the desktop stops using software drawing."
+    }
+  ]
+}

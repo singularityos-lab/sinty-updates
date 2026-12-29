@@ -1,0 +1,53 @@
+{
+  "version": "v321",
+  "product": "26",
+  "build": "26A153",
+  "date": "2026-11-15",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Desktop",
+      "text": "It adapts to tablet, phone, TV and watch, for each screen."
+    },
+    {
+      "kind": "added",
+      "area": "Phone",
+      "text": "A home screen with pages and editing, recent apps and a panel that follows the finger."
+    },
+    {
+      "kind": "added",
+      "area": "Tablet",
+      "text": "Apps side by side with a divider."
+    },
+    {
+      "kind": "added",
+      "area": "Watch",
+      "text": "Ten faces that can be customized."
+    },
+    {
+      "kind": "added",
+      "area": "Desktop",
+      "text": "Picture in picture, and a four finger pinch that shows the desktop."
+    },
+    {
+      "kind": "added",
+      "area": "Atelier",
+      "text": "Child and imported bodies, hair, colors, shoes and poses, and vehicles edited by points and edges."
+    },
+    {
+      "kind": "improved",
+      "area": "Icons",
+      "text": "New icons for settings, watch, remote, gestures and VPN."
+    },
+    {
+      "kind": "fixed",
+      "area": "Startup",
+      "text": "Computers whose firmware has no framebuffer show the boot screen."
+    },
+    {
+      "kind": "fixed",
+      "area": "Windows",
+      "text": "The click that brings a window forward no longer presses what is under it."
+    }
+  ]
+}

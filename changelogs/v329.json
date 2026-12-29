@@ -1,0 +1,38 @@
+{
+  "version": "v329",
+  "product": "26",
+  "build": "26A161",
+  "date": "2026-11-19",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "TV",
+      "text": "A new home screen with a featured title, colored app tiles and what you were watching."
+    },
+    {
+      "kind": "added",
+      "area": "Store",
+      "text": "App sources can be managed in Settings, and links to an app open its page."
+    },
+    {
+      "kind": "added",
+      "area": "Phone",
+      "text": "The lock screen opens with a swipe and has a touch keypad."
+    },
+    {
+      "kind": "added",
+      "area": "Pixel 7 Pro",
+      "text": "Audio with speaker protection, and firmware taken from the phone's own partition."
+    },
+    {
+      "kind": "improved",
+      "area": "Displays",
+      "text": "The default scale follows the size of the screen."
+    },
+    {
+      "kind": "fixed",
+      "area": "Wi-Fi",
+      "text": "The connection survives when the device changes name."
+    }
+  ]
+}

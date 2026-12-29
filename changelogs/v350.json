@@ -1,0 +1,33 @@
+{
+  "version": "v350",
+  "product": "26",
+  "build": "26A182",
+  "date": "2026-11-23",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Hub",
+      "text": "Mail appears with its formatting and attachments, and the agenda of the week opens by pulling the list down."
+    },
+    {
+      "kind": "added",
+      "area": "Hub",
+      "text": "On tablets the list and the content are side by side, and each chat app has its own account."
+    },
+    {
+      "kind": "improved",
+      "area": "Hub",
+      "text": "Apps opened from it slide in, and a swipe goes back."
+    },
+    {
+      "kind": "fixed",
+      "area": "Startup",
+      "text": "The desktop waits for a connected screen before it starts."
+    },
+    {
+      "kind": "fixed",
+      "area": "Mobile network",
+      "text": "The eSIM gets the right modem line."
+    }
+  ]
+}

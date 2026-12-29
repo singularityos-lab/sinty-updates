@@ -1,0 +1,28 @@
+{
+  "version": "v339",
+  "product": "26",
+  "build": "26A171",
+  "date": "2026-11-21",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Displays",
+      "text": "Desktop screens are enlarged automatically only from 192 dpi."
+    },
+    {
+      "kind": "fixed",
+      "area": "Wallpaper",
+      "text": "SVG wallpapers load and have a preview."
+    },
+    {
+      "kind": "fixed",
+      "area": "Desktop",
+      "text": "The logo in the top bar turns dark on bright wallpapers."
+    },
+    {
+      "kind": "fixed",
+      "area": "Network",
+      "text": "Wired and USB links that become ready late get their address."
+    }
+  ]
+}

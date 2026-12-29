@@ -1,0 +1,38 @@
+{
+  "version": "v338",
+  "product": "26",
+  "build": "26A170",
+  "date": "2026-11-21",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Screen keyboard",
+      "text": "Swipe typing, word completion and correction, and a key for the language."
+    },
+    {
+      "kind": "added",
+      "area": "Lock screen",
+      "text": "Quick unlock with a short PIN or a pattern, after a full sign in."
+    },
+    {
+      "kind": "added",
+      "area": "Phone",
+      "text": "The home pill moves the app window with your finger."
+    },
+    {
+      "kind": "fixed",
+      "area": "Recording",
+      "text": "The recording apps have the encoders they need."
+    },
+    {
+      "kind": "fixed",
+      "area": "Camera",
+      "text": "The picture is upright on devices with a turned sensor."
+    },
+    {
+      "kind": "fixed",
+      "area": "Setup",
+      "text": "The first setup waits for a slow start of the graphics."
+    }
+  ]
+}

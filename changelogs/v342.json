@@ -1,0 +1,48 @@
+{
+  "version": "v342",
+  "product": "26",
+  "build": "26A174",
+  "date": "2026-11-22",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Icons",
+      "text": "The new Iride icons cover the apps, with animations in dock and Settings. Files shows their preview."
+    },
+    {
+      "kind": "added",
+      "area": "Mobile network",
+      "text": "New pages in Settings for carrier, 4G only, roaming, access point and the data used this month."
+    },
+    {
+      "kind": "added",
+      "area": "Mobile network",
+      "text": "eSIM profiles can be managed, and the SIM PIN changed or unblocked with the PUK."
+    },
+    {
+      "kind": "added",
+      "area": "Mobile network",
+      "text": "A recovery page restarts the modem."
+    },
+    {
+      "kind": "added",
+      "area": "Pointer",
+      "text": "The cursor reacts when it enters a control and when you press."
+    },
+    {
+      "kind": "fixed",
+      "area": "Phone and Messages",
+      "text": "A failed call or message says why and leads to the right setting."
+    },
+    {
+      "kind": "fixed",
+      "area": "Messages",
+      "text": "On phones the list and the chat are shown one at a time."
+    },
+    {
+      "kind": "fixed",
+      "area": "Airplane mode",
+      "text": "It stays on after a restart and also switches the modem off."
+    }
+  ]
+}

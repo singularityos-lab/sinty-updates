@@ -1,0 +1,53 @@
+{
+  "version": "v328",
+  "product": "26",
+  "build": "26A160",
+  "date": "2026-11-19",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Phone",
+      "text": "Setup and login fit the screen, with a touch keypad and a swipe to unlock."
+    },
+    {
+      "kind": "added",
+      "area": "Screen keyboard",
+      "text": "It appears when you touch a text field, with a layout for phones."
+    },
+    {
+      "kind": "added",
+      "area": "Battery",
+      "text": "Energy use is measured per app, and programs that run away are flagged."
+    },
+    {
+      "kind": "added",
+      "area": "Kernel",
+      "text": "Linux 7.3.5."
+    },
+    {
+      "kind": "added",
+      "area": "ARM",
+      "text": "Support for more boards, with graphics on Adreno and Mali."
+    },
+    {
+      "kind": "improved",
+      "area": "Login",
+      "text": "The login screen draws faster."
+    },
+    {
+      "kind": "fixed",
+      "area": "Hardware",
+      "text": "The information page shows processor, model and graphics of ARM boards."
+    },
+    {
+      "kind": "fixed",
+      "area": "Clock",
+      "text": "Boards without a battery get the time at start."
+    },
+    {
+      "kind": "fixed",
+      "area": "Wi-Fi",
+      "text": "Reconnecting gets an address again."
+    }
+  ]
+}

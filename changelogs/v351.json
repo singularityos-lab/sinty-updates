@@ -1,0 +1,43 @@
+{
+  "version": "v351",
+  "product": "26",
+  "build": "26A183",
+  "date": "2026-11-24",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Nearby",
+      "text": "Sinty devices can be placed beside your screens. Keyboard and pointer pass to them across the edge."
+    },
+    {
+      "kind": "added",
+      "area": "Nearby",
+      "text": "Drag a window to another device to move the app there. Edit and Notes go with documents and history, and apps that cannot move are shown from here."
+    },
+    {
+      "kind": "added",
+      "area": "Nearby",
+      "text": "One window alone can be cast to another device."
+    },
+    {
+      "kind": "added",
+      "area": "Displays",
+      "text": "A Studio appears as a monitor in the map."
+    },
+    {
+      "kind": "improved",
+      "area": "On-screen display",
+      "text": "Volume, brightness and media keys have a new panel with animated icons and the track being played."
+    },
+    {
+      "kind": "fixed",
+      "area": "Nearby",
+      "text": "A shared desktop no longer lags."
+    },
+    {
+      "kind": "fixed",
+      "area": "Keyboard",
+      "text": "Media keys work in the session."
+    }
+  ]
+}

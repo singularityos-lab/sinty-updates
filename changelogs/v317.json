@@ -1,0 +1,18 @@
+{
+  "version": "v317",
+  "product": "26",
+  "build": "26A149",
+  "date": "2026-11-12",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Wi-Fi",
+      "text": "The list of networks no longer crashes while it changes."
+    },
+    {
+      "kind": "fixed",
+      "area": "Startup",
+      "text": "The splash screen is drawn whole before it is shown."
+    }
+  ]
+}

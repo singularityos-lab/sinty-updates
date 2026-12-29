@@ -1,0 +1,63 @@
+{
+  "version": "v327",
+  "product": "26",
+  "build": "26A159",
+  "date": "2026-11-18",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "ARM",
+      "text": "Sinty OS starts on the Arduino UNO Q."
+    },
+    {
+      "kind": "added",
+      "area": "TV",
+      "text": "Music, Videos, Photos, Radio and Store have home pages made for the remote."
+    },
+    {
+      "kind": "added",
+      "area": "Videos",
+      "text": "The home page has what you were watching and your library."
+    },
+    {
+      "kind": "added",
+      "area": "File chooser",
+      "text": "It shows which app is asking."
+    },
+    {
+      "kind": "added",
+      "area": "Browser",
+      "text": "It asks before it downloads the component for protected video."
+    },
+    {
+      "kind": "improved",
+      "area": "TV",
+      "text": "The focus comes back to the item you left, and dialogs fit the screen."
+    },
+    {
+      "kind": "fixed",
+      "area": "Write",
+      "text": "Files changed by others are not overwritten without telling you, and typed revisions are merged."
+    },
+    {
+      "kind": "fixed",
+      "area": "Settings",
+      "text": "Two programs can save settings at the same time."
+    },
+    {
+      "kind": "fixed",
+      "area": "Wi-Fi",
+      "text": "Names resolve after moving between access points."
+    },
+    {
+      "kind": "fixed",
+      "area": "Sign-in",
+      "text": "A locked security chip says how long to wait, not that the PIN is wrong."
+    },
+    {
+      "kind": "fixed",
+      "area": "Slides",
+      "text": "Table rows grow with their text."
+    }
+  ]
+}

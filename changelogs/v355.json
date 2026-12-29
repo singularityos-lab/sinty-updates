@@ -1,0 +1,38 @@
+{
+  "version": "v355",
+  "product": "26",
+  "build": "26A187",
+  "date": "2026-11-24",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Sinty IT",
+      "text": "Computers managed by an organization have a device agent, and its members sign in with their domain password."
+    },
+    {
+      "kind": "added",
+      "area": "Network",
+      "text": "Each connection has a type, private or public, and a data plan. The firewall follows the type."
+    },
+    {
+      "kind": "added",
+      "area": "Updates",
+      "text": "Devices on the same network can pass signed updates to each other. A switch in Settings turns it on and off."
+    },
+    {
+      "kind": "added",
+      "area": "Logs",
+      "text": "The sealed log records logins, service failures, restarts, app crashes, battery and drive alerts."
+    },
+    {
+      "kind": "improved",
+      "area": "Nearby",
+      "text": "On public networks the computer stays hidden and refuses connections."
+    },
+    {
+      "kind": "improved",
+      "area": "Debug bridge",
+      "text": "Network sessions are refused on public networks. The cable still works."
+    }
+  ]
+}

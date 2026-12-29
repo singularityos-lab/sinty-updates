@@ -1,0 +1,83 @@
+{
+  "version": "v314",
+  "product": "26",
+  "build": "26A146",
+  "date": "2026-11-12",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Sinty AI",
+      "text": "Most apps offer it their actions, from alarms and mail to maps and virtual machines."
+    },
+    {
+      "kind": "added",
+      "area": "Sinty AI",
+      "text": "A page in Settings for mode, voice, tasks and recent changes, and a button to undo the last one."
+    },
+    {
+      "kind": "added",
+      "area": "Profiles",
+      "text": "A group of settings, app options and areas that you switch together."
+    },
+    {
+      "kind": "added",
+      "area": "NVIDIA",
+      "text": "The NVIDIA driver is installed on request from Settings. Without it the open driver is used."
+    },
+    {
+      "kind": "added",
+      "area": "Sinty Key",
+      "text": "Open your session on another computer, move your home, update or rescue a computer from the Key."
+    },
+    {
+      "kind": "added",
+      "area": "Security",
+      "text": "A FIDO2 security key can be added to the PIN. Without a TPM the login asks for a passphrase."
+    },
+    {
+      "kind": "added",
+      "area": "One-time codes",
+      "text": "Codes received by mail or message are offered where you need them, and used messages can be deleted."
+    },
+    {
+      "kind": "added",
+      "area": "Typing",
+      "text": "More Chinese input schemes, Japanese, tables of your own and learned phrases."
+    },
+    {
+      "kind": "added",
+      "area": "Drives",
+      "text": "Health history of USB drives, and warnings for worn or fake ones."
+    },
+    {
+      "kind": "added",
+      "area": "Displays",
+      "text": "Every screen can be dimmed, also those without a brightness control."
+    },
+    {
+      "kind": "added",
+      "area": "ARM",
+      "text": "Builds for ARM, with Jetson, RK3588 and Raspberry Pi firmware."
+    },
+    {
+      "kind": "improved",
+      "area": "Performance",
+      "text": "Thumbnails, backups and library scans leave the processor to what you are doing."
+    },
+    {
+      "kind": "improved",
+      "area": "Privileges",
+      "text": "Network, firewall, drives and parental controls go through system services instead of commands run as administrator."
+    },
+    {
+      "kind": "fixed",
+      "area": "Startup Key",
+      "text": "It can be made from an installed system, and a new one does not keep the PIN of the old computer."
+    },
+    {
+      "kind": "fixed",
+      "area": "Keyring",
+      "text": "The first login no longer asks for a second password."
+    }
+  ]
+}

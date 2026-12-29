@@ -1,0 +1,43 @@
+{
+  "version": "v307",
+  "product": "26",
+  "build": "26A139",
+  "date": "2026-11-09",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Sinty Key",
+      "text": "A USB drive with your Sinty OS, locked with your PIN, that works on any computer. The installer creates it, and Settings backs it up and revokes it."
+    },
+    {
+      "kind": "added",
+      "area": "Typing",
+      "text": "Chinese, Japanese, Korean and Vietnamese. Ctrl+Space changes the method."
+    },
+    {
+      "kind": "added",
+      "area": "Battery",
+      "text": "Idle apps in the background are paused, and an idle NVIDIA card is switched off."
+    },
+    {
+      "kind": "improved",
+      "area": "Battery",
+      "text": "Fewer wake-ups and disk writes, with disk maintenance left for mains power."
+    },
+    {
+      "kind": "fixed",
+      "area": "Suspend",
+      "text": "The computer stays awake while media plays or an app is working."
+    },
+    {
+      "kind": "fixed",
+      "area": "Battery",
+      "text": "It powers off when the charge reaches the critical level."
+    },
+    {
+      "kind": "fixed",
+      "area": "Lock screen",
+      "text": "After too many wrong PINs it says how long to wait."
+    }
+  ]
+}

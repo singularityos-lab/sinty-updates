@@ -1,0 +1,28 @@
+{
+  "version": "v348",
+  "product": "26",
+  "build": "26A180",
+  "date": "2026-11-23",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Updates",
+      "text": "A running download can be cancelled."
+    },
+    {
+      "kind": "fixed",
+      "area": "Updates",
+      "text": "The first check is repeated until network and clock are ready, and changing channel stops the current download."
+    },
+    {
+      "kind": "fixed",
+      "area": "Startup",
+      "text": "Apps set to start with the session also start when they are hidden from the launcher."
+    },
+    {
+      "kind": "fixed",
+      "area": "Wi-Fi",
+      "text": "Power saving stays off on mains power."
+    }
+  ]
+}

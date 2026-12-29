@@ -1,0 +1,38 @@
+{
+  "version": "v318",
+  "product": "26",
+  "build": "26A150",
+  "date": "2026-11-13",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Updates",
+      "text": "A release can be applied while the system runs. If the restarted services do not hold, it goes back."
+    },
+    {
+      "kind": "added",
+      "area": "Wallpapers",
+      "text": "Gate, Passage and Loophole."
+    },
+    {
+      "kind": "improved",
+      "area": "Sinty AI",
+      "text": "The same names for modes and providers everywhere."
+    },
+    {
+      "kind": "fixed",
+      "area": "Keyboard",
+      "text": "Keys no longer stay pressed after using an input method."
+    },
+    {
+      "kind": "fixed",
+      "area": "Desktop",
+      "text": "The accent color is right from the first frame."
+    },
+    {
+      "kind": "fixed",
+      "area": "Shutdown",
+      "text": "A shutdown asked while the system starts is honored."
+    }
+  ]
+}

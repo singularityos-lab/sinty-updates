@@ -1,0 +1,23 @@
+{
+  "version": "v335",
+  "product": "26",
+  "build": "26A167",
+  "date": "2026-11-20",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "LED matrix",
+      "text": "Panels show useful content. They are set up in Displays."
+    },
+    {
+      "kind": "added",
+      "area": "Pixel 7 Pro",
+      "text": "First support for the cameras."
+    },
+    {
+      "kind": "fixed",
+      "area": "Debug bridge",
+      "text": "The pairing request is kept while its screen opens."
+    }
+  ]
+}

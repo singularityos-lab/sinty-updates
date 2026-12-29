@@ -1,0 +1,38 @@
+{
+  "version": "v354",
+  "product": "26",
+  "build": "26A186",
+  "date": "2026-11-24",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Apps",
+      "text": "Almost every app moves to another device with its open content, history and view."
+    },
+    {
+      "kind": "added",
+      "area": "Nearby",
+      "text": "Files and content can be dragged across the edge to a device placed beside the screen, and the clipboard is shared with it."
+    },
+    {
+      "kind": "improved",
+      "area": "Apps",
+      "text": "All the apps start in stages, with the window first and the heavy work after it."
+    },
+    {
+      "kind": "fixed",
+      "area": "Music",
+      "text": "Next and previous play the right track."
+    },
+    {
+      "kind": "fixed",
+      "area": "Write",
+      "text": "The same document always gives the same DOCX file."
+    },
+    {
+      "kind": "fixed",
+      "area": "LED matrix",
+      "text": "The controller is retried at every start."
+    }
+  ]
+}
