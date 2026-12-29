@@ -1,0 +1,13 @@
+{
+  "version": "v376",
+  "product": "26",
+  "build": "26A208",
+  "date": "2026-11-28",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Memory",
+      "text": "When memory runs out the session that is using it up is stopped, instead of the whole computer freezing."
+    }
+  ]
+}

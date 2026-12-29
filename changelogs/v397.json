@@ -1,0 +1,28 @@
+{
+  "version": "v397",
+  "product": "26",
+  "build": "26A229",
+  "date": "2026-12-24",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Linux shell",
+      "text": "It opens bash, survives a pause, rests while idle, and ends with the status of the command it ran."
+    },
+    {
+      "kind": "fixed",
+      "area": "Linux shell",
+      "text": "Installed packages are configured after the system folders are ready. Remove, inspect and burn work on the right database."
+    },
+    {
+      "kind": "fixed",
+      "area": "Linux shell",
+      "text": "dsh opens when it is started directly."
+    },
+    {
+      "kind": "fixed",
+      "area": "Shell",
+      "text": "The crop watcher of the screen recorder no longer wakes itself."
+    }
+  ]
+}

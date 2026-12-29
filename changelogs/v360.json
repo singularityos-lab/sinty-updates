@@ -1,0 +1,18 @@
+{
+  "version": "v360",
+  "product": "26",
+  "build": "26A192",
+  "date": "2026-11-25",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Updates",
+      "text": "The free space is checked before downloading."
+    },
+    {
+      "kind": "fixed",
+      "area": "Fonts",
+      "text": "Inter is preferred for sans-serif text."
+    }
+  ]
+}

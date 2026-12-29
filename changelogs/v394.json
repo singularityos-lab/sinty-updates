@@ -1,0 +1,18 @@
+{
+  "version": "v394",
+  "product": "26",
+  "build": "26A226",
+  "date": "2026-12-10",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Session",
+      "text": "A login reaches the desktop. The session program was missing from v393."
+    },
+    {
+      "kind": "fixed",
+      "area": "Updates",
+      "text": "The health check of a boot fails when the desktop session program is missing."
+    }
+  ]
+}

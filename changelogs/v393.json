@@ -1,0 +1,63 @@
+{
+  "version": "v393",
+  "product": "26",
+  "build": "26A225",
+  "date": "2026-12-10",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Toolkit",
+      "text": "The desktop and its apps move from GTK 4 to SIT, our own toolkit. GTK 4 stays for third-party apps."
+    },
+    {
+      "kind": "added",
+      "area": "Linux shell",
+      "text": "ush is rewritten in Foundation, with a permission broker, a guard on deletions, its own network and environments for Android and iOS development."
+    },
+    {
+      "kind": "added",
+      "area": "System",
+      "text": "No shell scripts are left in the boot, the services and the recovery. The system shell is fnsh."
+    },
+    {
+      "kind": "added",
+      "area": "Browser",
+      "text": "Extensions and developer tools run in its own engine, which also shows mail in Lettere and previews in Edit and Write."
+    },
+    {
+      "kind": "added",
+      "area": "Session",
+      "text": "One program starts every desktop session."
+    },
+    {
+      "kind": "added",
+      "area": "System",
+      "text": "Our own coreutils replace the script based commands."
+    },
+    {
+      "kind": "added",
+      "area": "Shell",
+      "text": "Fold and rotation lock settings. Window previews when the pointer is over the dock are on by default."
+    },
+    {
+      "kind": "improved",
+      "area": "Texts",
+      "text": "The strings of the desktop, the installer and the apps are rewritten."
+    },
+    {
+      "kind": "improved",
+      "area": "Calculator",
+      "text": "Its engine and unit conversion are rewritten in Foundation."
+    },
+    {
+      "kind": "fixed",
+      "area": "Android",
+      "text": "Its tasks start only once Android has finished booting."
+    },
+    {
+      "kind": "removed",
+      "area": "Image",
+      "text": "bash and sinty-sh are removed."
+    }
+  ]
+}

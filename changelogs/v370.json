@@ -1,0 +1,13 @@
+{
+  "version": "v370",
+  "product": "26",
+  "build": "26A202",
+  "date": "2026-11-26",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Assistant",
+      "text": "It reaches the web, the clipboard, the devices and the user guide, and follows long goals."
+    }
+  ]
+}

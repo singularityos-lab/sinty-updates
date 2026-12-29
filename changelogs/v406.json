@@ -1,0 +1,21 @@
+{
+  "version": "v406",
+  "product": "27",
+  "build": "27A238",
+  "date": "2026-12-28",
+  "desktop": [
+    "2026.12.28-47"
+  ],
+  "changes": [
+    {
+      "kind": "added",
+      "area": "X11 apps",
+      "text": "Programs that need X11, such as KeePassXC, open on Sinty OS."
+    },
+    {
+      "kind": "added",
+      "area": "Linux shell",
+      "text": "Programs installed in the shell can open X11 windows."
+    }
+  ]
+}

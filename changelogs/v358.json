@@ -1,0 +1,18 @@
+{
+  "version": "v358",
+  "product": "26",
+  "build": "26A190",
+  "date": "2026-11-25",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Nearby",
+      "text": "It asks only once for a screen that is already waiting for an answer."
+    },
+    {
+      "kind": "fixed",
+      "area": "Search",
+      "text": "Network Type is found and opens on the current connection."
+    }
+  ]
+}

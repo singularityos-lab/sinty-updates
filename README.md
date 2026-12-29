@@ -17,6 +17,15 @@ Keep `firmware-active-{amd,nvidia}.{img,hash}` in the same directory as
 `<rootfs.erofs>`. Then upload the eight listed artifacts to the `<version>` GitHub
 Release and push.
 
+## Changelogs
+
+`changelogs/<version>.json` says what changed in each release, and
+[sinty.dev/builds](https://sinty.dev/builds/) shows it. The publish workflow writes the file
+from `release/changelog.json` of the OS repository and stops if it is missing or was already
+used. `desktop` lists the releases of Sinty Desktop that the build brings: their changes are in
+the [`releases`](https://github.com/singularityos-lab/singularity-desktop/tree/master/releases)
+folder of its repository.
+
 ## Artifact proxy
 
 The Worker route at `/artifacts/<version>/<asset>` follows the GitHub Release redirect on

@@ -1,0 +1,18 @@
+{
+  "version": "v367",
+  "product": "26",
+  "build": "26A199",
+  "date": "2026-11-26",
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "Battery",
+      "text": "Services for power, disks and keys wake up only for real events instead of polling."
+    },
+    {
+      "kind": "fixed",
+      "area": "Settings",
+      "text": "The definitions of the settings come from the installed packages and not from old copies."
+    }
+  ]
+}

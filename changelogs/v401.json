@@ -1,0 +1,33 @@
+{
+  "version": "v401",
+  "product": "27",
+  "build": "27A233",
+  "date": "2026-12-27",
+  "desktop": [
+    "2026.12.27-41",
+    "2026.12.27-35",
+    "2026.12.27-34"
+  ],
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Displays",
+      "text": "The compositor applies ICC color profiles, and the colors of a display are forgotten when its session ends."
+    },
+    {
+      "kind": "added",
+      "area": "Virtual machines",
+      "text": "The pointer follows the one of the host, and the clock is taken from the host."
+    },
+    {
+      "kind": "added",
+      "area": "Devices",
+      "text": "First support for Google Pixel 9 and OnePlus Nord N10 5G. Not yet tried on the devices."
+    },
+    {
+      "kind": "fixed",
+      "area": "Trial",
+      "text": "The trial desktop opens again when its session ends."
+    }
+  ]
+}

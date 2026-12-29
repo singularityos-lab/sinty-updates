@@ -1,0 +1,26 @@
+{
+  "version": "v405",
+  "product": "27",
+  "build": "27A237",
+  "date": "2026-12-28",
+  "desktop": [
+    "2026.12.28-46"
+  ],
+  "changes": [
+    {
+      "kind": "added",
+      "area": "AppImage",
+      "text": "Old AppImages that need FUSE 2 run through libfuse2-compat on FUSE 3."
+    },
+    {
+      "kind": "fixed",
+      "area": "Android",
+      "text": "Android starts as a phone, and its home screen no longer keeps crashing."
+    },
+    {
+      "kind": "fixed",
+      "area": "Android",
+      "text": "Apps older than Android 17 no longer crash when they share a picture."
+    }
+  ]
+}

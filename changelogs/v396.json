@@ -1,0 +1,53 @@
+{
+  "version": "v396",
+  "product": "26",
+  "build": "26A228",
+  "date": "2026-12-23",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Shell",
+      "text": "The whole desktop shell is rewritten in Foundation, with its Settings pages, plugins and phone, tablet, TV, car, watch and smart display forms."
+    },
+    {
+      "kind": "added",
+      "area": "Leafs",
+      "text": "The terminal is rewritten in Foundation. It keeps SSH passwords in the keychain, picks its font from a list and shows the folder and title of the prompt."
+    },
+    {
+      "kind": "added",
+      "area": "Calculator and Contacts",
+      "text": "Rewritten in Foundation."
+    },
+    {
+      "kind": "added",
+      "area": "Portal",
+      "text": "Apps can read the look of the desktop."
+    },
+    {
+      "kind": "fixed",
+      "area": "Portal",
+      "text": "The region of a screenshot is chosen without a shell script."
+    },
+    {
+      "kind": "fixed",
+      "area": "Lock screen",
+      "text": "An app that holds the pointer lets it go when the session locks."
+    },
+    {
+      "kind": "fixed",
+      "area": "Installer",
+      "text": "The progress bar follows the real installation."
+    },
+    {
+      "kind": "fixed",
+      "area": "Setup",
+      "text": "On an installed system the first setup starts instead of the installer."
+    },
+    {
+      "kind": "fixed",
+      "area": "Linux shell",
+      "text": "Its package tools are part of the image, so its first start needs no download."
+    }
+  ]
+}

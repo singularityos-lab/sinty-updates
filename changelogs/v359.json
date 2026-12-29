@@ -1,0 +1,13 @@
+{
+  "version": "v359",
+  "product": "26",
+  "build": "26A191",
+  "date": "2026-11-25",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Authentication",
+      "text": "Password dialogs appear again. The session file did not carry the name of the login session."
+    }
+  ]
+}

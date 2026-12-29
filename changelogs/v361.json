@@ -1,0 +1,18 @@
+{
+  "version": "v361",
+  "product": "26",
+  "build": "26A193",
+  "date": "2026-11-25",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Firewall",
+      "text": "Nearby and Sinty Core declare the ports they use."
+    },
+    {
+      "kind": "fixed",
+      "area": "Nearby",
+      "text": "A paired device is followed to its new address, and dead links end within a minute."
+    }
+  ]
+}

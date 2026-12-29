@@ -1,0 +1,33 @@
+{
+  "version": "v379",
+  "product": "26",
+  "build": "26A211",
+  "date": "2026-11-29",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Car",
+      "text": "Android Auto over USB and wireless, a car home, Bluetooth audio and hands-free calls."
+    },
+    {
+      "kind": "added",
+      "area": "Smart home",
+      "text": "Bridges, doorbell notifications, unlocking a door and a page in Settings."
+    },
+    {
+      "kind": "added",
+      "area": "Smart display",
+      "text": "A panel for screens in the house."
+    },
+    {
+      "kind": "added",
+      "area": "Displays",
+      "text": "A projected screen has its own touch and keys."
+    },
+    {
+      "kind": "fixed",
+      "area": "Wi-Fi",
+      "text": "A network that has just appeared is searched before giving up."
+    }
+  ]
+}

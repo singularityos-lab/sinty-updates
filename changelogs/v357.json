@@ -1,0 +1,13 @@
+{
+  "version": "v357",
+  "product": "26",
+  "build": "26A189",
+  "date": "2026-11-25",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Search",
+      "text": "Each result of Settings is listed once."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "version": "v399",
+  "product": "26",
+  "build": "26A231",
+  "date": "2026-12-25",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Android",
+      "text": "Android apps open in windows of the desktop, drawn on the graphics card of the computer, at the density of the screen."
+    },
+    {
+      "kind": "added",
+      "area": "Windows",
+      "text": "They move between workspaces from the keyboard and by dragging."
+    },
+    {
+      "kind": "added",
+      "area": "Windows",
+      "text": "Light and shadow that follow the wallpaper, with matching corners."
+    },
+    {
+      "kind": "added",
+      "area": "Widgets",
+      "text": "World clock, weather forecast, system usage and calendar events in the overview."
+    },
+    {
+      "kind": "improved",
+      "area": "Android",
+      "text": "The machine gives memory back while it rests."
+    },
+    {
+      "kind": "improved",
+      "area": "Settings",
+      "text": "Search reads one index, built while the computer is idle."
+    },
+    {
+      "kind": "improved",
+      "area": "Apps",
+      "text": "Backups, Calendar, Characters, Clock, Color Picker, Disks, Edit, Files, Fonts, Help, Logs, Nearby, Printers, QR Codes, Scanner, Store, Tour, Usage and Weather are rewritten in Foundation and share one toolkit."
+    },
+    {
+      "kind": "improved",
+      "area": "Installer",
+      "text": "It uses the same toolkit as the apps."
+    },
+    {
+      "kind": "improved",
+      "area": "Services",
+      "text": "The printer service ends after thirty idle seconds."
+    },
+    {
+      "kind": "fixed",
+      "area": "Files",
+      "text": "Names with spaces, percent signs and links open correctly. The used and free space of a disk are shown."
+    },
+    {
+      "kind": "fixed",
+      "area": "Overview",
+      "text": "It opens with its apps and without a dark cover."
+    },
+    {
+      "kind": "fixed",
+      "area": "Screenshots",
+      "text": "Named with the local time, with their thumbnail."
+    },
+    {
+      "kind": "fixed",
+      "area": "Windows",
+      "text": "Shadows start from the visible card of a dialog, and desktop menus stay above the dock."
+    },
+    {
+      "kind": "fixed",
+      "area": "Keyboard",
+      "text": "Held keys stay pressed when an input method ends."
+    },
+    {
+      "kind": "fixed",
+      "area": "Privacy",
+      "text": "Terminal state, Nearby keys and history, the weather cache and the cloud index are readable only by you."
+    },
+    {
+      "kind": "fixed",
+      "area": "Installer",
+      "text": "The disk page opens when no disk is chosen yet."
+    },
+    {
+      "kind": "fixed",
+      "area": "Linux shell",
+      "text": "The package programs that the image did not ship are back."
+    }
+  ]
+}

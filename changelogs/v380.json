@@ -1,0 +1,23 @@
+{
+  "version": "v380",
+  "product": "26",
+  "build": "26A212",
+  "date": "2026-11-29",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "SIX",
+      "text": "A signed SIX kernel can be prepared and tried at the next start."
+    },
+    {
+      "kind": "added",
+      "area": "Graphics",
+      "text": "The NVIDIA driver is delivered through updates."
+    },
+    {
+      "kind": "fixed",
+      "area": "Updates",
+      "text": "Downloads survive a change of network."
+    }
+  ]
+}

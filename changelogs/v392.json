@@ -1,0 +1,23 @@
+{
+  "version": "v392",
+  "product": "26",
+  "build": "26A224",
+  "date": "2026-12-08",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Updates",
+      "text": "The system returns to the last good release when an update fails its health check."
+    },
+    {
+      "kind": "added",
+      "area": "Updates",
+      "text": "They download without a session open."
+    },
+    {
+      "kind": "added",
+      "area": "Recovery",
+      "text": "It reaches the network by cable."
+    }
+  ]
+}

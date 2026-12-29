@@ -1,0 +1,13 @@
+{
+  "version": "v356",
+  "product": "26",
+  "build": "26A188",
+  "date": "2026-11-24",
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "Devices",
+      "text": "This build takes the current Sinty Core, the service that connects your devices."
+    }
+  ]
+}

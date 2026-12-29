@@ -1,0 +1,13 @@
+{
+  "version": "v382",
+  "product": "26",
+  "build": "26A214",
+  "date": "2026-11-30",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "SIX",
+      "text": "Preparing a kernel trial waits for the TPM to answer."
+    }
+  ]
+}

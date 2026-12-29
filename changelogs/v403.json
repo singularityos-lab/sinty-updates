@@ -1,0 +1,23 @@
+{
+  "version": "v403",
+  "product": "27",
+  "build": "27A235",
+  "date": "2026-12-27",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Kernel",
+      "text": "Linux 7.3.11."
+    },
+    {
+      "kind": "added",
+      "area": "Wi-Fi",
+      "text": "Support for MediaTek MT7922 and more wireless drivers."
+    },
+    {
+      "kind": "fixed",
+      "area": "Wi-Fi",
+      "text": "The switch works on radios that appear late, and your choice is restored."
+    }
+  ]
+}

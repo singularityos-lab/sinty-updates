@@ -1,0 +1,13 @@
+{
+  "version": "v378",
+  "product": "26",
+  "build": "26A210",
+  "date": "2026-11-28",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Animations",
+      "text": "They keep running on a screen where nothing else moves."
+    }
+  ]
+}

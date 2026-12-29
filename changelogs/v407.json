@@ -1,0 +1,21 @@
+{
+  "version": "v407",
+  "product": "27",
+  "build": "27A239",
+  "date": "2026-12-28",
+  "desktop": [
+    "2026.12.28-48"
+  ],
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Memory",
+      "text": "The desktop has priority over the apps started from it."
+    },
+    {
+      "kind": "fixed",
+      "area": "Battery",
+      "text": "The power service leaves out remaining times that cannot be true."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": "v390",
+  "product": "26",
+  "build": "26A222",
+  "date": "2026-12-08",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Developers",
+      "text": "The Foundation SDK and the fnsh shell are part of the image."
+    },
+    {
+      "kind": "added",
+      "area": "Apps",
+      "text": "Icons, theme, accent and light or dark style reach sandboxed and Flatpak apps while they run."
+    },
+    {
+      "kind": "added",
+      "area": "Appearance",
+      "text": "Translucent windows are blurred, and GTK apps get a translucent theme."
+    },
+    {
+      "kind": "added",
+      "area": "System",
+      "text": "The boot, the compositor, the login screen and the bus services start without shell scripts."
+    },
+    {
+      "kind": "added",
+      "area": "Gestures",
+      "text": "Shapes drawn with Super held reach the shell."
+    },
+    {
+      "kind": "fixed",
+      "area": "Apps",
+      "text": "Custom accent icons are kept."
+    }
+  ]
+}

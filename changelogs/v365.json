@@ -1,0 +1,18 @@
+{
+  "version": "v365",
+  "product": "26",
+  "build": "26A197",
+  "date": "2026-11-26",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Performance",
+      "text": "Background work gives way to apps when both use the disk."
+    },
+    {
+      "kind": "fixed",
+      "area": "Network",
+      "text": "A cable that is plugged in again gets its address."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "version": "v389",
+  "product": "26",
+  "build": "26A221",
+  "date": "2026-12-07",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Nearby",
+      "text": "Send to and receive from LocalSend and Quick Share devices."
+    },
+    {
+      "kind": "added",
+      "area": "Nearby",
+      "text": "Choose who can see this device, and share an encrypted clipboard between your own devices."
+    },
+    {
+      "kind": "added",
+      "area": "Pulse",
+      "text": "Gestures drawn with Super and the touchpad."
+    },
+    {
+      "kind": "added",
+      "area": "Sound",
+      "text": "A mixer for each app."
+    },
+    {
+      "kind": "added",
+      "area": "Privacy",
+      "text": "An access log, an indicator, and a limit on how long an app may use the camera, the microphone and the location."
+    },
+    {
+      "kind": "added",
+      "area": "Notifications",
+      "text": "Summaries."
+    },
+    {
+      "kind": "added",
+      "area": "TV",
+      "text": "The arrows move by position on the home."
+    },
+    {
+      "kind": "added",
+      "area": "Assistant",
+      "text": "Sinty AI appears as a collaborator in apps and shared sessions."
+    },
+    {
+      "kind": "added",
+      "area": "Appearance",
+      "text": "GTK apps follow the theme and the accent of the system."
+    },
+    {
+      "kind": "added",
+      "area": "Prompts",
+      "text": "Permission, Wi-Fi and sign-in requests share one compact dialog."
+    },
+    {
+      "kind": "added",
+      "area": "Android",
+      "text": "The install window opens at once while Android starts, and shows the version and the permissions of a package."
+    },
+    {
+      "kind": "added",
+      "area": "Store",
+      "text": "It shows the updates that wait for a newer Sinty OS."
+    },
+    {
+      "kind": "added",
+      "area": "cpak",
+      "text": "The network of a container can be limited to chosen domains."
+    },
+    {
+      "kind": "added",
+      "area": "Edit",
+      "text": "Foundation sources are highlighted."
+    },
+    {
+      "kind": "fixed",
+      "area": "Lock screen",
+      "text": "Keys released while the screen is locked no longer stay pressed."
+    },
+    {
+      "kind": "fixed",
+      "area": "Theme",
+      "text": "Entries, menus and default buttons use the text color of the theme, and dropdowns show their arrow."
+    }
+  ]
+}

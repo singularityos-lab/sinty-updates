@@ -1,0 +1,17 @@
+{
+  "version": "v402",
+  "product": "27",
+  "build": "27A234",
+  "date": "2026-12-27",
+  "desktop": [
+    "2026.12.27-43",
+    "2026.12.27-42"
+  ],
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Images",
+      "text": "Every stable release has an installer image."
+    }
+  ]
+}

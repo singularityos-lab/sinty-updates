@@ -1,0 +1,13 @@
+{
+  "version": "v368",
+  "product": "26",
+  "build": "26A200",
+  "date": "2026-11-26",
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "Build",
+      "text": "The desktop data is downloaded again at every build, so an old copy cannot ship."
+    }
+  ]
+}

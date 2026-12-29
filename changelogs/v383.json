@@ -1,0 +1,13 @@
+{
+  "version": "v383",
+  "product": "26",
+  "build": "26A215",
+  "date": "2026-11-30",
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "Parental controls",
+      "text": "The service is rewritten in Foundation, the first of the system."
+    }
+  ]
+}

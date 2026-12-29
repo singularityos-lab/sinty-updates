@@ -1,0 +1,28 @@
+{
+  "version": "v391",
+  "product": "26",
+  "build": "26A223",
+  "date": "2026-12-08",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Session",
+      "text": "The desktop, the first boot and the installer start from the login service."
+    },
+    {
+      "kind": "added",
+      "area": "Developers",
+      "text": "fnsh and the Foundation SDK on the image are version 1.4.0."
+    },
+    {
+      "kind": "fixed",
+      "area": "Updates",
+      "text": "An update is confirmed only after the login screen has come up, and the checks can take longer than 30 seconds."
+    },
+    {
+      "kind": "fixed",
+      "area": "Login",
+      "text": "Updated installs still sign in when the login command changes."
+    }
+  ]
+}

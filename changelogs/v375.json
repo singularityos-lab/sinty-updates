@@ -1,0 +1,38 @@
+{
+  "version": "v375",
+  "product": "26",
+  "build": "26A207",
+  "date": "2026-11-28",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Organizations",
+      "text": "Managed policy, a kiosk mode with one app, a sign-in notice, lock limits, a rule for removable storage, and held updates with a maintenance window."
+    },
+    {
+      "kind": "added",
+      "area": "TV",
+      "text": "Widgets on the home."
+    },
+    {
+      "kind": "improved",
+      "area": "TV",
+      "text": "The cover behind the song that is playing is blurred once instead of at every frame."
+    },
+    {
+      "kind": "improved",
+      "area": "Wi-Fi",
+      "text": "Networks are searched only while someone looks at the list."
+    },
+    {
+      "kind": "fixed",
+      "area": "TV",
+      "text": "Pressing a key no longer redraws the whole home."
+    },
+    {
+      "kind": "fixed",
+      "area": "Services",
+      "text": "A second copy of a service waits for the first one instead of failing."
+    }
+  ]
+}

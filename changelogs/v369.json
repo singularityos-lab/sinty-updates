@@ -1,0 +1,13 @@
+{
+  "version": "v369",
+  "product": "26",
+  "build": "26A201",
+  "date": "2026-11-26",
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "Build",
+      "text": "ARM build of v368, with every change since v362."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "version": "v386",
+  "product": "26",
+  "build": "26A218",
+  "date": "2026-12-05",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Android",
+      "text": "The guest follows the theme of the computer."
+    },
+    {
+      "kind": "added",
+      "area": "Virtual machines",
+      "text": "A guest that shows only app windows has a main screen of the right size."
+    },
+    {
+      "kind": "improved",
+      "area": "Services",
+      "text": "The scheduler and the video helper of screen sharing no longer use C code."
+    },
+    {
+      "kind": "fixed",
+      "area": "Displays",
+      "text": "The D-Ink row has its icon."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": "v366",
+  "product": "26",
+  "build": "26A198",
+  "date": "2026-11-26",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Sound",
+      "text": "The audio session manager no longer stops at exit."
+    }
+  ]
+}

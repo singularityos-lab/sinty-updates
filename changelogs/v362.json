@@ -1,0 +1,23 @@
+{
+  "version": "v362",
+  "product": "26",
+  "build": "26A194",
+  "date": "2026-11-25",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Sign-in",
+      "text": "Sinty sign-ins can be confirmed with a key of this device, kept in the TPM."
+    },
+    {
+      "kind": "added",
+      "area": "Organizations",
+      "text": "A device can be enrolled from Settings, and removed with a signed request."
+    },
+    {
+      "kind": "fixed",
+      "area": "Icons",
+      "text": "The icon theme stays when the desktop settings do not name one."
+    }
+  ]
+}

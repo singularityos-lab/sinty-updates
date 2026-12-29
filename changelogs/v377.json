@@ -1,0 +1,23 @@
+{
+  "version": "v377",
+  "product": "26",
+  "build": "26A209",
+  "date": "2026-11-28",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Performance",
+      "text": "A screen where nothing moves stays idle under a frame rate limit."
+    },
+    {
+      "kind": "fixed",
+      "area": "Logs",
+      "text": "They are written in groups instead of at every line."
+    },
+    {
+      "kind": "fixed",
+      "area": "Compositor",
+      "text": "It stops asking for effect buffers at every frame after a failure."
+    }
+  ]
+}

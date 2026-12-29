@@ -1,0 +1,23 @@
+{
+  "version": "v371",
+  "product": "26",
+  "build": "26A203",
+  "date": "2026-11-26",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Assistant",
+      "text": "It can run, browse and restore backups, and place and answer calls."
+    },
+    {
+      "kind": "added",
+      "area": "Assistant",
+      "text": "It presses controls on the screen that offer no click action."
+    },
+    {
+      "kind": "fixed",
+      "area": "Assistant",
+      "text": "Long goals survive restarts and stops."
+    }
+  ]
+}

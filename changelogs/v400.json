@@ -1,0 +1,153 @@
+{
+  "version": "v400",
+  "product": "27",
+  "build": "27A232",
+  "date": "2026-12-26",
+  "desktop": [
+    "2026.12.26-33",
+    "2026.12.26-32",
+    "2026.12.26-31",
+    "2026.12.26-30",
+    "2026.12.26-27",
+    "2026.12.26-26",
+    "2026.12.26-21",
+    "2026.12.26-20",
+    "2026.12.26-18",
+    "2026.12.26-17",
+    "2026.12.26-16",
+    "2026.12.25-13",
+    "2026.12.25-11"
+  ],
+  "changes": [
+    {
+      "kind": "added",
+      "area": "System",
+      "text": "This is Sinty OS 27. Every system component and app is built with Foundation 1.7.1."
+    },
+    {
+      "kind": "added",
+      "area": "Accessibility",
+      "text": "Screen reader, with names for windows and controls. It starts from Settings, Accessibility."
+    },
+    {
+      "kind": "added",
+      "area": "Accessibility",
+      "text": "The login and lock screens have accessibility options and full keyboard control."
+    },
+    {
+      "kind": "added",
+      "area": "Hand control",
+      "text": "The camera can be chosen."
+    },
+    {
+      "kind": "added",
+      "area": "App Installer",
+      "text": "Debian packages and AppImages install from Files."
+    },
+    {
+      "kind": "added",
+      "area": "Online media",
+      "text": "Plugins for Spotify, YouTube and other sources."
+    },
+    {
+      "kind": "added",
+      "area": "Trial",
+      "text": "A desktop to try before installing."
+    },
+    {
+      "kind": "added",
+      "area": "Edit",
+      "text": "It can start the project of an app and package it for the Store."
+    },
+    {
+      "kind": "added",
+      "area": "Keyring",
+      "text": "It opens with the password of the login."
+    },
+    {
+      "kind": "added",
+      "area": "Photos",
+      "text": "Camera link, video cuts and slideshow export."
+    },
+    {
+      "kind": "added",
+      "area": "Compositor",
+      "text": "It is now called sinty-compositor."
+    },
+    {
+      "kind": "added",
+      "area": "Build profiles",
+      "text": "Smaller systems for devices with little storage."
+    },
+    {
+      "kind": "added",
+      "area": "Devices",
+      "text": "First support for Fairphone 5, Fairphone 6 and Surface Pro 12-inch. Not yet tried on the devices."
+    },
+    {
+      "kind": "added",
+      "area": "Machines",
+      "text": "Virtual machines have a network card, with a router inside the monitor."
+    },
+    {
+      "kind": "improved",
+      "area": "Apps",
+      "text": "The larger creative and office apps, such as Montage, Wave, Vector, Draw, Database, Spreadsheet, Notes and Photos, run on the new toolkit."
+    },
+    {
+      "kind": "improved",
+      "area": "Terminal",
+      "text": "The touchpad scrolls as fast as in the other views, with inertia."
+    },
+    {
+      "kind": "improved",
+      "area": "Terminal",
+      "text": "Only recent lines are read for snapshots, less often."
+    },
+    {
+      "kind": "improved",
+      "area": "Edit",
+      "text": "Panes and file trees load when they are needed, and the visible text is highlighted first."
+    },
+    {
+      "kind": "improved",
+      "area": "Screenshots",
+      "text": "The flash is fainter."
+    },
+    {
+      "kind": "fixed",
+      "area": "Keyboard",
+      "text": "Typing no longer stops when an input method lets go of the keyboard."
+    },
+    {
+      "kind": "fixed",
+      "area": "Settings",
+      "text": "Search works before its index is ready and Enter opens the first result."
+    },
+    {
+      "kind": "fixed",
+      "area": "Settings",
+      "text": "The network time switch changes only when you touch it."
+    },
+    {
+      "kind": "fixed",
+      "area": "Store",
+      "text": "Results are ranked by name, and installed apps open from their card."
+    },
+    {
+      "kind": "fixed",
+      "area": "Session",
+      "text": "The apps of a session close when it ends."
+    },
+    {
+      "kind": "fixed",
+      "area": "Picture in picture",
+      "text": "It is offered again on a desktop attached after login."
+    },
+    {
+      "kind": "fixed",
+      "area": "Windows",
+      "text": "A window without a title is named after its app."
+    }
+  ]
+}

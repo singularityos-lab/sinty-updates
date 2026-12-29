@@ -1,0 +1,13 @@
+{
+  "version": "v372",
+  "product": "26",
+  "build": "26A204",
+  "date": "2026-11-27",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Assistant",
+      "text": "The contents of its bar are centered at any scale and font size."
+    }
+  ]
+}

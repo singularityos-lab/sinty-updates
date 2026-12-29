@@ -1,0 +1,33 @@
+{
+  "version": "v363",
+  "product": "26",
+  "build": "26A195",
+  "date": "2026-11-26",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Performance",
+      "text": "Background services run in their own group with lower priority, and the compositor with a higher one."
+    },
+    {
+      "kind": "added",
+      "area": "Reliability",
+      "text": "A compositor or shell that hangs is restarted. Crash and kernel logs are kept on disk with a size limit."
+    },
+    {
+      "kind": "added",
+      "area": "cpak",
+      "text": "Flatpak remotes, isolated tray icons and shared fonts."
+    },
+    {
+      "kind": "improved",
+      "area": "Battery",
+      "text": "The shell, the camera and the media players react to events instead of polling. Disks and audio save power on mains power too."
+    },
+    {
+      "kind": "fixed",
+      "area": "Security",
+      "text": "Network names and search domains can no longer write into network files, and debugging connections have stricter limits."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": "v387",
+  "product": "26",
+  "build": "26A219",
+  "date": "2026-12-05",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Android",
+      "text": "Android is an app of the Store. It starts when an app needs it and turns off after five minutes without one."
+    },
+    {
+      "kind": "added",
+      "area": "Machines",
+      "text": "Guests can shut down from the inside and from the host."
+    },
+    {
+      "kind": "fixed",
+      "area": "cpak",
+      "text": "Downloaded layers are verified before they are kept."
+    },
+    {
+      "kind": "fixed",
+      "area": "cpak",
+      "text": "Flatpak apps can show tray icons, and the working folder is kept."
+    },
+    {
+      "kind": "fixed",
+      "area": "Parental controls",
+      "text": "The service no longer grows in memory."
+    }
+  ]
+}

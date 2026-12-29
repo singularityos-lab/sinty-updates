@@ -1,0 +1,36 @@
+{
+  "version": "v404",
+  "product": "27",
+  "build": "27A236",
+  "date": "2026-12-28",
+  "desktop": [
+    "2026.12.27-45"
+  ],
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Android",
+      "text": "The Android machine has a network card, so its apps reach the Internet."
+    },
+    {
+      "kind": "fixed",
+      "area": "Android",
+      "text": "Android starts without a script and without its own title bars over the windows."
+    },
+    {
+      "kind": "fixed",
+      "area": "Android",
+      "text": "The graphics driver frees the buffers of closed programs, and the virtual machine holds as many as a full Android needs."
+    },
+    {
+      "kind": "fixed",
+      "area": "Android",
+      "text": "A program that closes its graphics connection early no longer stops the virtual machine."
+    },
+    {
+      "kind": "fixed",
+      "area": "Wi-Fi",
+      "text": "Firmware for Intel cards from 2008 to 2012 is included."
+    }
+  ]
+}

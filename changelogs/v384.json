@@ -1,0 +1,68 @@
+{
+  "version": "v384",
+  "product": "26",
+  "build": "26A216",
+  "date": "2026-12-05",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "D-Ink",
+      "text": "A mode for paper-like screens, without motion and translucency, in the quick settings and in Displays."
+    },
+    {
+      "kind": "added",
+      "area": "Android",
+      "text": "Android apps can run in windows of the desktop."
+    },
+    {
+      "kind": "added",
+      "area": "Virtual machines",
+      "text": "Our own monitor, with display, sound and input made for app windows."
+    },
+    {
+      "kind": "added",
+      "area": "Touchpad",
+      "text": "It can be ignored while typing or with a mouse connected."
+    },
+    {
+      "kind": "added",
+      "area": "Windows",
+      "text": "They can be moved from any point while a chosen key is held."
+    },
+    {
+      "kind": "added",
+      "area": "Screen keyboard",
+      "text": "A key splits it in two."
+    },
+    {
+      "kind": "added",
+      "area": "Bluetooth",
+      "text": "Devices can be searched in Settings."
+    },
+    {
+      "kind": "added",
+      "area": "Phones",
+      "text": "The computer is announced to phones over Bluetooth, and shares network and disk over USB."
+    },
+    {
+      "kind": "added",
+      "area": "Files",
+      "text": "A warning appears in system folders."
+    },
+    {
+      "kind": "improved",
+      "area": "System",
+      "text": "Init, recovery, login, power, devices, keys, time, language, device name, Sinty Core, the assistant and other services are rewritten in Foundation."
+    },
+    {
+      "kind": "fixed",
+      "area": "Keyboard",
+      "text": "A click while a key is held no longer triggers its shortcut."
+    },
+    {
+      "kind": "fixed",
+      "area": "Shell",
+      "text": "The panel and the dock are freed when they are rebuilt."
+    }
+  ]
+}

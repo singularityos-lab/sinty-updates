@@ -1,0 +1,13 @@
+{
+  "version": "v381",
+  "product": "26",
+  "build": "26A213",
+  "date": "2026-11-29",
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "SIX",
+      "text": "The reason why a kernel trial could not be prepared is kept."
+    }
+  ]
+}

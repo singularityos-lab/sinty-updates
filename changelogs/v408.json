@@ -1,0 +1,21 @@
+{
+  "version": "v408",
+  "product": "27",
+  "build": "27A240",
+  "date": "2026-12-29",
+  "desktop": [
+    "2026.12.28-49"
+  ],
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Memory",
+      "text": "When memory runs out the largest app is paused, and the desktop, the compositor and the other apps stay responsive. v407 gave the session too much protected memory and stopped it as a whole."
+    },
+    {
+      "kind": "fixed",
+      "area": "Session",
+      "text": "\"Reopen your windows?\" shows the icons of the apps. On slow computers some were still missing."
+    }
+  ]
+}

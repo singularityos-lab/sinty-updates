@@ -1,0 +1,13 @@
+{
+  "version": "v374",
+  "product": "26",
+  "build": "26A206",
+  "date": "2026-11-27",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "TV",
+      "text": "The home shows what is playing."
+    }
+  ]
+}

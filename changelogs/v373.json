@@ -1,0 +1,28 @@
+{
+  "version": "v373",
+  "product": "26",
+  "build": "26A205",
+  "date": "2026-11-27",
+  "changes": [
+    {
+      "kind": "added",
+      "area": "Assistant",
+      "text": "It shows each step while it works."
+    },
+    {
+      "kind": "fixed",
+      "area": "Displays",
+      "text": "A change of screen applies at once, and the last screen is never turned off."
+    },
+    {
+      "kind": "fixed",
+      "area": "Assistant",
+      "text": "The contents of its bar are centered at any scale and font size."
+    },
+    {
+      "kind": "fixed",
+      "area": "Sound",
+      "text": "The audio codec stays awake while speakers are plugged in."
+    }
+  ]
+}

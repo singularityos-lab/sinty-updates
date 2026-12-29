@@ -1,0 +1,13 @@
+{
+  "version": "v385",
+  "product": "26",
+  "build": "26A217",
+  "date": "2026-12-05",
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "Services",
+      "text": "Login, power and device services read hardware directly in Foundation, without C code."
+    }
+  ]
+}

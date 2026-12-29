@@ -1,0 +1,33 @@
+{
+  "version": "v364",
+  "product": "26",
+  "build": "26A196",
+  "date": "2026-11-26",
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "Apps",
+      "text": "They start by reading the style sheet once."
+    },
+    {
+      "kind": "improved",
+      "area": "Login and lock screens",
+      "text": "They sleep until there is something to do."
+    },
+    {
+      "kind": "improved",
+      "area": "Shell",
+      "text": "The history of notifications and of the clipboard is saved without stalls."
+    },
+    {
+      "kind": "fixed",
+      "area": "Network",
+      "text": "Damaged connection files no longer stop the network service."
+    },
+    {
+      "kind": "fixed",
+      "area": "Compositor",
+      "text": "Margins requested by programs are limited."
+    }
+  ]
+}

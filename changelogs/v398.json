@@ -1,0 +1,28 @@
+{
+  "version": "v398",
+  "product": "26",
+  "build": "26A230",
+  "date": "2026-12-24",
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "Services",
+      "text": "Idle services wake less often."
+    },
+    {
+      "kind": "fixed",
+      "area": "Permissions",
+      "text": "Each row says how long a permission lasts and when it was used."
+    },
+    {
+      "kind": "fixed",
+      "area": "Settings",
+      "text": "The spacing of the wallpaper, background app and credential groups is restored, and texts use the right plural."
+    },
+    {
+      "kind": "fixed",
+      "area": "Shell",
+      "text": "Widgets and pictures that the panels no longer show are given back."
+    }
+  ]
+}
