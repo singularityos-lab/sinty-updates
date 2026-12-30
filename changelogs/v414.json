@@ -1,0 +1,31 @@
+{
+  "version": "v414",
+  "product": "27",
+  "build": "27A246",
+  "date": "2026-12-30",
+  "desktop": [
+    "2026.12.56"
+  ],
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "System",
+      "text": "The whole system is built again with Foundation 1.7.7. In v412 and v413 the compiler could give a program a wrong value after a loop, without an error."
+    },
+    {
+      "kind": "fixed",
+      "area": "System",
+      "text": "The shell and the apps give back memory they kept by mistake after some actions."
+    },
+    {
+      "kind": "fixed",
+      "area": "Keyboard",
+      "text": "Switching to the English (US) layout works again. After another layout had been used, the system went back to that one every time."
+    },
+    {
+      "kind": "added",
+      "area": "Fonts",
+      "text": "Text in Chinese, Japanese, Korean, Hindi, Bengali, Tamil, Thai, Burmese, Khmer, Ethiopic, Tibetan and other scripts is shown. Before, the system had no fonts for them and drew empty boxes."
+    }
+  ]
+}
