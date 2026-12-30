@@ -1,0 +1,16 @@
+{
+  "version": "v413",
+  "product": "27",
+  "build": "27A245",
+  "date": "2026-12-30",
+  "desktop": [
+    "2026.12.55"
+  ],
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "Sinty IT",
+      "text": "Sinty IT uses the toolkit of the system instead of a copy of its own. The app goes from 62 MB to about 1 MB."
+    }
+  ]
+}
