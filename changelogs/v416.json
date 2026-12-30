@@ -1,0 +1,17 @@
+{
+  "version": "v416",
+  "product": "27",
+  "build": "27A248",
+  "date": "2026-12-30",
+  "desktop": [
+    "2026.12.61",
+    "2026.12.62"
+  ],
+  "changes": [
+    {
+      "kind": "fixed",
+      "area": "Apps",
+      "text": "Backups, Disks, Edit and the Store no longer risk losing a value they had already read. The compiler used for the previous version could clear it in some cases, and an app that needed it again could close."
+    }
+  ]
+}
