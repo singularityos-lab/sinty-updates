@@ -1,0 +1,26 @@
+{
+  "version": "v412",
+  "product": "27",
+  "build": "27A244",
+  "date": "2026-12-29",
+  "desktop": [
+    "2026.12.54"
+  ],
+  "changes": [
+    {
+      "kind": "improved",
+      "area": "System",
+      "text": "The desktop, the apps and the system services are built with Forge, the code generator of the Foundation language, in place of LLVM."
+    },
+    {
+      "kind": "fixed",
+      "area": "Languages",
+      "text": "The screen reader speaks its own messages in the language you chose. Its translations were missing from the system."
+    },
+    {
+      "kind": "improved",
+      "area": "System",
+      "text": "Tools meant only for building software are no longer part of the system image."
+    }
+  ]
+}
