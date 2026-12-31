@@ -9,6 +9,16 @@ ATOMLOOPS="${ATOMLOOPS:-$HOME/Projects/personal/AtomLoops}"
 SIGNING_KEY="${SIGNING_KEY:-$ATOMLOOPS/signing-v1.key}"
 SIGNING_CERT="${SIGNING_CERT:-$ATOMLOOPS/signing-cert-v1.json}"
 
+# ATOM_SIGN names a built atom-sign; a release made before AtomLoops moved to
+# Foundation runs the one in its checkout.
+atom_sign() {
+    if [ -n "${ATOM_SIGN:-}" ]; then
+        "$ATOM_SIGN" "$@"
+    else
+        ( cd "$ATOMLOOPS" && go run ./cmd/atom-sign "$@" )
+    fi
+}
+
 version="${1:?usage: publish.sh <version> <rootfs.erofs> <kernelcache.efi> [channel]}"
 rootfs="${2:?rootfs artifact required}"
 kc="${3:?kernelcache artifact required}"
@@ -103,7 +113,7 @@ fi
 if [ -n "${APPLY_CLASS:-}" ]; then
     set -- "$@" --apply-class "$APPLY_CLASS" --live-from "${LIVE_FROM:?set LIVE_FROM with APPLY_CLASS}"
 fi
-( cd "$ATOMLOOPS" && go run ./cmd/atom-sign manifest "$@" \
+atom_sign manifest "$@" \
     --version "$version" --min-version "$min" --arch "$arch" \
     --product-name "$product_name" --product-version "$product_version" \
     --product-build "$product_build" \
@@ -114,7 +124,7 @@ fi
     --kc-sig "$kc_sig" --kc-sig-url "$base/$(basename "$kc_sig")" \
     --bundle "name=amd,img=$amd_firmware,url=$base/$(basename "$amd_firmware"),verity=$amd_firmware_verity,hashtree=$amd_firmware_hash,hashtree-url=$base/$(basename "$amd_firmware_hash"),version=$amd_firmware_version,chips=amd$amd_firmware_extra" \
     --bundle "name=nvidia,img=$nvidia_firmware,url=$base/$(basename "$nvidia_firmware"),verity=$nvidia_firmware_verity,hashtree=$nvidia_firmware_hash,hashtree-url=$base/$(basename "$nvidia_firmware_hash"),version=$nvidia_firmware_version,chips=nvidia$nvidia_firmware_extra" \
-    --out "$here/$channel/manifest.json" )
+    --out "$here/$channel/manifest.json"
 # MANIFEST_EXTENSIONS names a JSON object stored as "extensions" before signing: the
 # updater ignores it, components that trust the verified manifest read their part.
 if [ -n "${MANIFEST_EXTENSIONS:-}" ]; then
@@ -122,8 +132,7 @@ if [ -n "${MANIFEST_EXTENSIONS:-}" ]; then
         "$here/$channel/manifest.json" > "$here/$channel/manifest.json.new"
     mv "$here/$channel/manifest.json.new" "$here/$channel/manifest.json"
 fi
-( cd "$ATOMLOOPS" && go run ./cmd/atom-sign sign \
-    --manifest "$here/$channel/manifest.json" --priv "$SIGNING_KEY" )
+atom_sign sign --manifest "$here/$channel/manifest.json" --priv "$SIGNING_KEY"
 
 # keep the (root-signed) signing cert alongside the manifest
 cp "$SIGNING_CERT"     "$here/$channel/signing-cert.json"
